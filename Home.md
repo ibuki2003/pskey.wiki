@@ -20,6 +20,7 @@ WebViewを使用したWeb版と遜色ない操作感が特徴です。
 ## 実装予定の機能 / 機能追加の要望
 
 [Issues](https://github.com/ibuki2003/pskey/issues) にて管理しています
+不具合報告もこちらへ。
 
 ## Gallery
 
