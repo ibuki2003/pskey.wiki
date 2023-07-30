@@ -7,7 +7,7 @@ WebViewを使用したWeb版と遜色ない操作感が特徴です。
 
 ## ダウンロード
 
-[Releasesページ](https://github.com/ibuki2003/pskey/releases)からapkファイルをダウンロードし、インストールしてください
+[Google Play Storeよりダウンロードしてください](https://play.google.com/store/apps/details?id=dev.fuwa.pskey)
 
 ## 主な機能
 
