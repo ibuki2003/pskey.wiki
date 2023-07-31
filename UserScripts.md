@@ -45,6 +45,21 @@ window.addEventListener("load", function () {
 
 </details>
 
+<details>
+<summary>ゲーミングモード(背景色を虹色にする)</summary>
+
+```js
+(()=>{
+  let x = 0;
+  setInterval(()=>{
+    window.ReactNativeWebView.postMessage(JSON.stringify({ type: 'theme', value: `#000;rgb(${255*Math.max(0,Math.sin(x))}, ${255*Math.max(0,Math.sin(x+6.28/3))}, ${255*Math.max(0,Math.sin(x-6.28/3))})` }));
+    x+=0.01;
+
+  }, 10);
+})();
+```
+</details>
+
 ## サンプル
 動作確認のためのサンプルです
 
