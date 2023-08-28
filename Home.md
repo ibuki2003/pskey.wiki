@@ -1,6 +1,6 @@
 # PSkey 解説Wiki
 
-<img src="https://raw.githubusercontent.com/ibuki2003/pskey/master/src/assets/icon.png" width="100px" height="100px" />
+<img src="https://raw.githubusercontent.com/ibuki2003/pskey/master/assets/icon.png" width="100px" height="100px" />
 
 PSkeyはスマートフォン用のMisskey専用クライアントです。
 WebViewを使用したWeb版と遜色ない操作感が特徴です。
