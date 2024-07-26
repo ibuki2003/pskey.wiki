@@ -25,4 +25,5 @@ WebViewを使用したWeb版と遜色ない操作感が特徴です。
 ## Gallery
 
 ![image](https://github.com/ibuki2003/pskey/assets/28347743/b584c0b3-4052-448d-8bdf-5e06ee43c79e)
+![Screenshot_20240724_205744](https://github.com/user-attachments/assets/cdbd1274-a11a-4167-9dbb-2b3daa82c618)
 
